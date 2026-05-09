@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marathon Bath Systems | Metro Detroit's #1 Bath Remodeling</title>
+<meta name="description" content="Tub-to-shower conversions, walk-in showers, bath refinishing & full remodels. 5-star rated, Google Guaranteed, Metro Detroit's trusted bath specialists since 20+ years.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #faf7f2;
+  --warm-white: #f5f0e8;
+  --stone: #c9b99a;
+  --sand: #e8dcc8;
+  --dark: #1a1410;
+  --charcoal: #2d2620;
+  --brown: #5c4a35;
+  --accent: #b8845a;
+  --accent2: #d4a574;
+  --teal: #4a7b7a;
+  --light-teal: #6fa3a2;
+  --gray: #8a7d72;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+/* ── NOISE TEXTURE OVERLAY ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.025'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: .4;
+}
+
+/* ── TOP BAR ── */
+.topbar {
+  background: var(--charcoal);
+  color: var(--sand);
+  padding: 10px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 12.5px;
+  letter-spacing: .4px;
+}
+.topbar-links { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.topbar a { color: var(--sand); text-decoration: none; transition: .2s; }
+.topbar a:hover { color: var(--accent2); }
+.topbar-dot { color: var(--stone); }
+.emergency-pill {
+  background: var(--accent);
+  color: #fff;
+  padding: 6px 18px;
+  border-radius: 100px;
+  font-weight: 600;
+  font-size: 11.5px;
+  letter-spacing: .8px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: .2s;
+  display: flex; align-items: center; gap: 7px;
+}
+.emergency-pill:hover { background: var(--accent2); color: #fff; }
+
+/* ── HEADER ── */
+header {
+  background: rgba(250, 247, 242, 0.96);
+  backdrop-filter: blur(20px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid rgba(201,185,154,.3);
+  transition: .3s;
+}
+.nav-wrap {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 48px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--charcoal);
+  text-decoration: none;
+  line-height: 1.1;
+}
+.logo span { color: var(--accent); font-style: italic; }
+.logo small { display: block; font-family: 'DM Sans', sans-serif; font-size: 10px; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gray); margin-top: 2px; }
+nav { display: flex; align-items: center; gap: 4px; }
+nav a {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--charcoal);
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: .2s;
+  letter-spacing: .2px;
+}
+nav a:hover { background: var(--warm-white); color: var(--accent); }
+.nav-cta {
+  background: var(--teal);
+  color: #fff !important;
+  padding: 10px 22px !important;
+  border-radius: 8px;
+  font-weight: 600 !important;
+  letter-spacing: .3px;
+  transition: .25s !important;
+}
+.nav-cta:hover { background: var(--light-teal) !important; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(74,123,122,.3); }
+
+/* ── HERO ── */
+.hero {
+  background: var(--charcoal);
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+.hero-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 60% at 65% 50%, rgba(184,132,90,.18) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 50% at 20% 80%, rgba(74,123,122,.15) 0%, transparent 60%);
+}
+.hero-tiles {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 48%;
+  background: linear-gradient(135deg, #2d2620 0%, #1a1410 100%);
+  clip-path: polygon(8% 0, 100% 0, 100% 100%, 0 100%);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 3px;
+  padding: 3px;
+  overflow: hidden;
+}
+.hero-tile {
+  background: rgba(201,185,154,.06);
+  border-radius: 2px;
+  transition: .5s;
+  animation: tilePulse 4s ease-in-out infinite;
+}
+.hero-tile:nth-child(3n) { animation-delay: .5s; }
+.hero-tile:nth-child(5n) { animation-delay: 1s; background: rgba(184,132,90,.1); }
+.hero-tile:nth-child(7n) { animation-delay: 1.5s; }
+@keyframes tilePulse {
+  0%, 100% { opacity: .4; }
+  50% { opacity: 1; }
+}
+.hero-inner {
+  position: relative;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 80px 48px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(74,123,122,.2);
+  border: 1px solid rgba(74,123,122,.4);
+  color: var(--light-teal);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 7px 16px;
+  border-radius: 100px;
+  margin-bottom: 28px;
+}
+.badge-star { color: #f5c842; font-size: 12px; }
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(44px, 5.5vw, 72px);
+  font-weight: 900;
+  line-height: 1.05;
+  color: var(--cream);
+  margin-bottom: 24px;
+  letter-spacing: -.5px;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--accent2);
+}
+.hero p {
+  font-size: 17px;
+  color: var(--stone);
+  line-height: 1.75;
+  max-width: 500px;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+.btn-hero-primary {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 15px 34px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  transition: .3s;
+  letter-spacing: .3px;
+}
+.btn-hero-primary:hover { background: var(--accent2); transform: translateY(-3px); box-shadow: 0 14px 36px rgba(184,132,90,.45); }
+.btn-hero-secondary {
+  background: transparent;
+  color: var(--cream);
+  font-weight: 600;
+  font-size: 14.5px;
+  padding: 15px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: 1.5px solid rgba(201,185,154,.35);
+  transition: .3s;
+}
+.btn-hero-secondary:hover { border-color: var(--accent2); color: var(--accent2); background: rgba(184,132,90,.08); }
+.hero-proof {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 36px;
+  padding-top: 36px;
+  border-top: 1px solid rgba(201,185,154,.15);
+}
+.proof-stars { color: #f5c842; font-size: 18px; letter-spacing: 2px; }
+.proof-text { font-size: 13px; color: var(--stone); line-height: 1.4; }
+.proof-text strong { color: var(--cream); font-weight: 600; }
+.proof-badges { display: flex; gap: 10px; margin-left: auto; }
+.proof-badge {
+  background: rgba(201,185,154,.1);
+  border: 1px solid rgba(201,185,154,.2);
+  border-radius: 8px;
+  padding: 10px 14px;
+  text-align: center;
+  font-size: 10.5px;
+  color: var(--stone);
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.proof-badge strong { display: block; font-size: 16px; color: var(--accent2); font-family: 'Playfair Display', serif; margin-bottom: 3px; }
+
+/* hero right side — offer card */
+.hero-offer {
+  background: rgba(250,247,242,.06);
+  border: 1px solid rgba(201,185,154,.2);
+  border-radius: 20px;
+  padding: 40px 36px;
+  backdrop-filter: blur(10px);
+  position: relative;
+  overflow: hidden;
+}
+.hero-offer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--light-teal));
+}
+.offer-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--light-teal);
+  margin-bottom: 12px;
+}
+.offer-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--cream);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.offer-price span { font-size: 24px; vertical-align: top; margin-top: 12px; display: inline-block; }
+.offer-desc {
+  font-size: 14.5px;
+  color: var(--stone);
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+.offer-includes { margin-bottom: 30px; }
+.offer-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--sand);
+  padding: 7px 0;
+  border-bottom: 1px solid rgba(201,185,154,.1);
+  list-style: none;
+}
+.offer-includes li:last-child { border-bottom: none; }
+.check { color: var(--light-teal); font-size: 15px; flex-shrink: 0; margin-top: 1px; }
+.btn-offer {
+  display: block;
+  background: linear-gradient(135deg, var(--teal), var(--light-teal));
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  transition: .3s;
+  letter-spacing: .3px;
+}
+.btn-offer:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(74,123,122,.4); }
+.offer-note { text-align: center; font-size: 11.5px; color: var(--gray); margin-top: 12px; }
+
+/* ── SERVICES ── */
+.services { background: var(--warm-white); padding: 110px 48px; }
+.services .max-w { max-width: 1260px; margin: 0 auto; }
+.section-header { margin-bottom: 64px; }
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.eyebrow::before { content: ''; width: 30px; height: 2px; background: var(--accent); border-radius: 2px; }
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 4.5vw, 54px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--charcoal);
+  letter-spacing: -.5px;
+}
+.section-title em { font-style: italic; color: var(--accent); }
+.section-sub { font-size: 16px; color: var(--gray); max-width: 580px; margin-top: 16px; line-height: 1.75; font-weight: 300; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.svc-card {
+  background: var(--cream);
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(201,185,154,.3);
+  transition: .4s;
+  cursor: pointer;
+}
+.svc-card:hover { transform: translateY(-8px); box-shadow: 0 30px 70px rgba(92,74,53,.12); border-color: var(--accent); }
+.svc-card-top {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  position: relative;
+  overflow: hidden;
+}
+.svc-card-top.tub { background: linear-gradient(135deg, #e8dcc8, #d4c5ae); }
+.svc-card-top.shower { background: linear-gradient(135deg, #c8dce8, #aec5d4); }
+.svc-card-top.walkin { background: linear-gradient(135deg, #c8e8d4, #aed4be); }
+.svc-card-top.refin { background: linear-gradient(135deg, #e8c8d4, #d4aebe); }
+.svc-card-top.full { background: linear-gradient(135deg, #dce8c8, #c5d4ae); }
+.svc-card-top.floor { background: linear-gradient(135deg, #e8d4c8, #d4beae); }
+.svc-card-body { padding: 28px 26px; }
+.svc-card-body h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 10px;
+}
+.svc-card-body p { font-size: 14px; color: var(--gray); line-height: 1.7; margin-bottom: 18px; }
+.svc-link {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: .2s;
+}
+.svc-link:hover { gap: 10px; }
+/* featured large card */
+.svc-card.featured {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.svc-card.featured .svc-card-top { height: 100%; min-height: 220px; font-size: 88px; }
+.svc-card.featured .svc-card-body { display: flex; flex-direction: column; justify-content: center; padding: 36px 32px; }
+.svc-card.featured h3 { font-size: 26px; }
+.price-tag {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 100px;
+  margin-bottom: 12px;
+  letter-spacing: .4px;
+}
+
+/* ── WHY CHOOSE ── */
+.why { padding: 110px 48px; background: var(--charcoal); }
+.why .max-w { max-width: 1260px; margin: 0 auto; }
+.why .section-title { color: var(--cream); }
+.why .section-sub { color: var(--stone); }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  margin-top: 60px;
+}
+.why-card {
+  background: rgba(250,247,242,.05);
+  border: 1px solid rgba(201,185,154,.12);
+  border-radius: 14px;
+  padding: 32px 26px;
+  transition: .35s;
+  text-align: center;
+}
+.why-card:hover { background: rgba(184,132,90,.1); border-color: rgba(184,132,90,.35); transform: translateY(-5px); }
+.why-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(184,132,90,.25), rgba(184,132,90,.1));
+  border: 1px solid rgba(184,132,90,.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin: 0 auto 20px;
+}
+.why-card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: var(--cream);
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.why-card p { font-size: 13.5px; color: var(--stone); line-height: 1.65; font-weight: 300; }
+
+/* ── REVIEWS ── */
+.reviews { padding: 110px 48px; background: var(--cream); }
+.reviews .max-w { max-width: 1260px; margin: 0 auto; }
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 60px;
+}
+.review-card {
+  background: var(--warm-white);
+  border: 1px solid rgba(201,185,154,.3);
+  border-radius: 16px;
+  padding: 32px 28px;
+  position: relative;
+  transition: .3s;
+}
+.review-card:hover { box-shadow: 0 20px 50px rgba(92,74,53,.1); transform: translateY(-4px); }
+.review-stars { color: #f5c842; font-size: 17px; letter-spacing: 2px; margin-bottom: 16px; }
+.review-text { font-size: 14.5px; color: var(--brown); line-height: 1.75; font-style: italic; font-weight: 300; margin-bottom: 22px; }
+.review-author { display: flex; align-items: center; gap: 12px; }
+.review-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.review-author-info strong { display: block; font-size: 14px; font-weight: 600; color: var(--charcoal); }
+.review-author-info span { font-size: 12px; color: var(--gray); }
+.review-source { position: absolute; top: 22px; right: 24px; font-size: 11px; color: var(--gray); font-weight: 600; letter-spacing: .5px; }
+
+/* ── PROCESS ── */
+.process { padding: 110px 48px; background: var(--warm-white); }
+.process .max-w { max-width: 1100px; margin: 0 auto; text-align: center; }
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  margin-top: 64px;
+  position: relative;
+}
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 32px;
+  left: calc(12.5% + 16px);
+  right: calc(12.5% + 16px);
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--light-teal));
+  z-index: 0;
+}
+.step {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  padding: 0 20px;
+}
+.step-num {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--charcoal);
+  border: 3px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--accent2);
+  margin: 0 auto 22px;
+  transition: .35s;
+}
+.step:hover .step-num { background: var(--accent); color: #fff; transform: scale(1.1); }
+.step h4 { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; color: var(--charcoal); margin-bottom: 10px; }
+.step p { font-size: 13.5px; color: var(--gray); line-height: 1.65; font-weight: 300; }
+
+/* ── CTA BANNER ── */
+.cta-section {
+  padding: 110px 48px;
+  background: linear-gradient(135deg, var(--teal) 0%, #2a5857 50%, var(--charcoal) 100%);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+.cta-section::before {
+  content: '';
+  position: absolute;
+  width: 700px; height: 700px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(184,132,90,.2) 0%, transparent 60%);
+  top: -300px; right: -200px;
+}
+.cta-section .max-w { max-width: 720px; margin: 0 auto; position: relative; }
+.cta-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(36px, 5vw, 58px);
+  color: var(--cream);
+  line-height: 1.15;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+.cta-section h2 em { color: var(--accent2); font-style: italic; }
+.cta-section p { font-size: 17px; color: rgba(232,220,200,.8); margin-bottom: 40px; line-height: 1.7; font-weight: 300; }
+.cta-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.btn-cta-white {
+  background: #fff;
+  color: var(--teal);
+  padding: 15px 36px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  text-decoration: none;
+  transition: .3s;
+}
+.btn-cta-white:hover { background: var(--cream); transform: translateY(-3px); box-shadow: 0 12px 32px rgba(0,0,0,.2); }
+.btn-cta-outline {
+  background: transparent;
+  color: var(--cream);
+  padding: 15px 36px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  border: 1.5px solid rgba(250,247,242,.4);
+  transition: .3s;
+}
+.btn-cta-outline:hover { border-color: var(--accent2); color: var(--accent2); }
+
+/* ── CONTACT ── */
+.contact { padding: 110px 48px; background: var(--cream); }
+.contact .max-w { max-width: 1100px; margin: 0 auto; }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+.contact-info h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+.contact-info h2 em { color: var(--accent); font-style: italic; }
+.contact-info p { color: var(--gray); line-height: 1.75; font-size: 15.5px; margin-bottom: 36px; font-weight: 300; }
+.contact-items { display: flex; flex-direction: column; gap: 18px; }
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 20px;
+  background: var(--warm-white);
+  border: 1px solid rgba(201,185,154,.25);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: .25s;
+}
+.contact-item:hover { border-color: var(--accent); background: #fff; }
+.contact-item-icon {
+  width: 44px; height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(184,132,90,.15), rgba(184,132,90,.05));
+  border: 1px solid rgba(184,132,90,.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.contact-item-text strong { display: block; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gray); font-weight: 600; margin-bottom: 3px; }
+.contact-item-text span { font-size: 15.5px; color: var(--charcoal); font-weight: 500; }
+.contact-form-card {
+  background: var(--charcoal);
+  border-radius: 20px;
+  padding: 44px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.contact-form-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2), var(--light-teal));
+}
+.form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  color: var(--cream);
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+.form-sub { font-size: 13.5px; color: var(--stone); margin-bottom: 28px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form-group { margin-bottom: 14px; }
+.form-group label { display: block; font-size: 11.5px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--stone); margin-bottom: 7px; }
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 16px;
+  background: rgba(250,247,242,.06);
+  border: 1px solid rgba(201,185,154,.2);
+  border-radius: 8px;
+  color: var(--cream);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14.5px;
+  transition: .2s;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: rgba(201,185,154,.4); }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus { outline: none; border-color: var(--accent); background: rgba(184,132,90,.08); }
+.form-group select option { background: var(--charcoal); color: #fff; }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.btn-form-submit {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: .3s;
+  letter-spacing: .4px;
+  margin-top: 6px;
+}
+.btn-form-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(184,132,90,.4); }
+
+/* ── FOOTER ── */
+footer {
+  background: #0f0c09;
+  padding: 70px 48px 30px;
+  border-top: 1px solid rgba(201,185,154,.1);
+}
+footer .max-w { max-width: 1260px; margin: 0 auto; }
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 50px;
+  border-bottom: 1px solid rgba(201,185,154,.1);
+}
+.footer-brand .logo-foot {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--cream);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.footer-brand .logo-foot span { color: var(--accent); font-style: italic; }
+.footer-brand p { font-size: 14px; color: var(--gray); line-height: 1.75; max-width: 280px; font-weight: 300; }
+.footer-brand .footer-badges { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.footer-badge-item {
+  background: rgba(201,185,154,.08);
+  border: 1px solid rgba(201,185,154,.15);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 11px;
+  color: var(--stone);
+  font-weight: 600;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.footer-col h5 { font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 18px; }
+.footer-col a { display: block; font-size: 14px; color: var(--gray); text-decoration: none; margin-bottom: 10px; transition: .2s; }
+.footer-col a:hover { color: var(--accent2); }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 28px;
+  font-size: 13px;
+  color: var(--gray);
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ── ANIMATIONS ── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 1024px) {
+  .hero-tiles { display: none; }
+  .hero-inner { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr 1fr; }
+  .svc-card.featured { grid-column: span 2; }
+  .why-grid { grid-template-columns: repeat(2, 1fr); }
+  .reviews-grid { grid-template-columns: 1fr 1fr; }
+  .process-steps { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  .process-steps::before { display: none; }
+  .contact-grid { grid-template-columns: 1fr; gap: 50px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 640px) {
+  .topbar, header .nav-wrap, .hero-inner, .services, .why, .reviews, .process, .contact { padding-left: 24px; padding-right: 24px; }
+  nav { display: none; }
+  .services-grid, .reviews-grid { grid-template-columns: 1fr; }
+  .svc-card.featured { grid-template-columns: 1fr; }
+  .svc-card.featured .svc-card-top { height: 160px; }
+  .why-grid, .process-steps { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="topbar-links">
+    <a href="tel:7348580804">📞 (734) 858-0804</a>
+    <span class="topbar-dot">·</span>
+    <a href="mailto:marathonbathsystems@gmail.com">marathonbathsystems@gmail.com</a>
+    <span class="topbar-dot">·</span>
+    <span>Mon–Fri 8AM–6PM EST</span>
+    <span class="topbar-dot">·</span>
+    <span>⭐⭐⭐⭐⭐ 5.0 Google Rating</span>
+  </div>
+  <a href="tel:7348580804" class="emergency-pill">⚡ Free Estimate — Call Now</a>
+</div>
+
+<!-- HEADER -->
+<header id="main-header">
+  <div class="nav-wrap">
+    <a href="https://marathonbathsystems.com/" class="logo">
+      Marathon <span>Bath</span> Systems
+      <small>Metro Detroit's Bath Specialists</small>
+    </a>
+    <nav>
+      <a href="https://marathonbathsystems.com/services/">Services</a>
+      <a href="https://marathonbathsystems.com/about-us/">Why Us</a>
+      <a href="https://marathonbathsystems.com/reviews/">Reviews</a>
+      <a href="https://marathonbathsystems.com/about-us/">Process</a>
+      <a href="https://marathonbathsystems.com/contact-us/">Contact</a>
+      <a href="https://marathonbathsystems.com/contact-us/" class="nav-cta">Free Estimate</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-tiles" aria-hidden="true">
+    <!-- 48 tiles -->
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+    <div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div><div class="hero-tile"></div>
+  </div>
+  <div class="hero-inner">
+    <div class="hero-content fade-up visible">
+      <div class="hero-badge"><span class="badge-star">★★★★★</span> Google Guaranteed · 20+ Years Experience</div>
+      <h1>Metro Detroit's<br><em>Premier Bath</em><br>Remodeling Co.</h1>
+      <p>Tub-to-shower conversions, walk-in showers, full bath remodels & refinishing. Superior craftsmanship, honest pricing, completed on time — guaranteed.</p>
+      <div class="hero-btns">
+        <a href="https://marathonbathsystems.com/contact-us/" class="btn-hero-primary">
+          Get Free Estimate
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:7348580804" class="btn-hero-secondary">📞 Call Now</a>
+      </div>
+      <div class="hero-proof">
+        <div>
+          <div class="proof-stars">★★★★★</div>
+          <div class="proof-text"><strong>Perfect 5.0 Rating</strong><br>Google & Angi Verified</div>
+        </div>
+        <div class="proof-badges">
+          <div class="proof-badge"><strong>2022</strong>Angi Super<br>Service Award</div>
+          <div class="proof-badge"><strong>✅</strong>Google<br>Guaranteed</div>
+          <div class="proof-badge"><strong>20+</strong>Years<br>Experience</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-offer fade-up visible" style="transition-delay:.2s">
+      <div class="offer-label">🔥 Limited Time Offer</div>
+      <div class="offer-price"><span>$</span>7,995</div>
+      <div class="offer-desc">Complete Tub-to-Walk-In Shower Conversion — all-inclusive, no hidden fees.</div>
+      <ul class="offer-includes">
+        <li><span class="check">✓</span>Remove existing tub & perimeter walls to framing</li>
+        <li><span class="check">✓</span>New acrylic shower base (standard size, white)</li>
+        <li><span class="check">✓</span>Waterproof wall panel system (5 color options)</li>
+        <li><span class="check">✓</span>Moen or Delta faucet, showerhead & grab bar</li>
+        <li><span class="check">✓</span>Plumbing modifications included</li>
+        <li><span class="check">✓</span>Chrome finish tension shower rod</li>
+        <li><span class="check">✓</span>Full cleanup & final inspection</li>
+      </ul>
+      <a href="https://marathonbathsystems.com/contact-us/" class="btn-offer">Claim This Offer →</a>
+      <div class="offer-note">Free in-home consultation · No pressure · Limited availability</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="max-w">
+    <div class="section-header fade-up">
+      <div class="eyebrow">What We Do</div>
+      <div class="section-title">Complete Bath<br><em>Transformation</em> Services</div>
+      <p class="section-sub">From a simple refinish to a full custom remodel — we handle every detail so you don't have to.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card featured fade-up">
+        <div class="svc-card-top shower">🚿</div>
+        <div class="svc-card-body">
+          <span class="price-tag">Most Popular — From $7,995</span>
+          <h3>Tub-to-Walk-In Shower Conversion</h3>
+          <p>Our most requested service. We remove your old bathtub and install a beautiful, accessible walk-in shower — typically completed in 2–3 days with minimal disruption to your home.</p>
+          <a href="https://marathonbathsystems.com/tub-to-walk-in-shower/" class="svc-link">Get a Free Quote →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up" style="transition-delay:.1s">
+        <div class="svc-card-top walkin">🛁</div>
+        <div class="svc-card-body">
+          <h3>Walk-In Bathtub Installation</h3>
+          <p>Safe, comfortable walk-in tubs designed for seniors and those with mobility needs. Available with jets for a therapeutic experience.</p>
+          <a href="https://marathonbathsystems.com/walk-in-shower/" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up" style="transition-delay:.15s">
+        <div class="svc-card-top refin">✨</div>
+        <div class="svc-card-body">
+          <h3>Tub & Tile Refinishing</h3>
+          <p>Breathe new life into worn tubs, tile, and countertops. Completed in 1–2 days with antimicrobial coatings. A fraction of replacement cost.</p>
+          <a href="https://marathonbathsystems.com/contact-us/" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up" style="transition-delay:.2s">
+        <div class="svc-card-top full">🔨</div>
+        <div class="svc-card-body">
+          <h3>Full Bathroom Remodel</h3>
+          <p>Complete bathroom transformations from demolition to final paint. Every phase expertly managed by our team.</p>
+          <a href="https://marathonbathsystems.com/contact-us/" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up" style="transition-delay:.25s">
+        <div class="svc-card-top tub">🪟</div>
+        <div class="svc-card-body">
+          <h3>Custom Shower Design</h3>
+          <p>Curbless, tiled enclosures, zero-entry — fully custom showers built to your space, style, and lifestyle.</p>
+          <a href="https://marathonbathsystems.com/walk-in-shower/" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="svc-card fade-up" style="transition-delay:.3s">
+        <div class="svc-card-top floor">🏠</div>
+        <div class="svc-card-body">
+          <h3>Flooring & Accessibility Upgrades</h3>
+          <p>Slip-resistant flooring, grab bars, safety upgrades and accessibility modifications for lasting comfort.</p>
+          <a href="https://marathonbathsystems.com/contact-us/" class="svc-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why-us">
+  <div class="max-w">
+    <div class="section-header fade-up" style="text-align:center">
+      <div class="eyebrow" style="justify-content:center">Why Homeowners Choose Us</div>
+      <div class="section-title">The Marathon <em style="color:var(--accent2)">Difference</em></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up">
+        <div class="why-icon">⭐</div>
+        <h4>Perfect 5-Star Rating</h4>
+        <p>Hundreds of verified 5-star reviews on Google and Angi. Angi Super Service Award winner 2022. The community's most trusted bath remodeler.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.1s">
+        <div class="why-icon">✅</div>
+        <h4>Google Guaranteed</h4>
+        <p>We're background-checked and Google Guaranteed — meaning you're protected every step of the way. Licensed and insured for your peace of mind.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.2s">
+        <div class="why-icon">💰</div>
+        <h4>Unbeatable Value</h4>
+        <p>Lean, efficient operation means significant savings passed directly to you. We consistently beat competitor quotes without compromising quality.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.3s">
+        <div class="why-icon">🏡</div>
+        <h4>Locally Based & Owned</h4>
+        <p>Based in Metro Detroit. We're your neighbors — we take immense pride in serving our local community and know local building codes inside out.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.05s">
+        <div class="why-icon">🔨</div>
+        <h4>20+ Years Experience</h4>
+        <p>Over two decades in construction with hundreds of successful bathroom transformations. Superior craftsmanship and attention to detail, every time.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.15s">
+        <div class="why-icon">📅</div>
+        <h4>On Time, On Budget</h4>
+        <p>We show up when we say we will and complete projects on schedule. No surprise costs — what we quote is what you pay.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.25s">
+        <div class="why-icon">🧹</div>
+        <h4>Spotless Cleanup</h4>
+        <p>Our crew treats your home with respect. Every job site is thoroughly cleaned at the end of each day. You'd barely know we were there.</p>
+      </div>
+      <div class="why-card fade-up" style="transition-delay:.35s">
+        <div class="why-icon">🛡️</div>
+        <h4>Premium Materials Only</h4>
+        <p>We use Moen, Delta, FIBO, and top-grade acrylic systems built to last. Quality materials mean a shower you'll love for decades.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="max-w">
+    <div class="section-header fade-up" style="text-align:center; margin-bottom:0">
+      <div class="eyebrow" style="justify-content:center">Real Customer Stories</div>
+      <div class="section-title">What Our Clients <em>Say</em></div>
+      <p class="section-sub" style="margin:16px auto 0">Every review below is verified — directly from Google and Angi.</p>
+    </div>
+    <div class="reviews-grid" style="margin-top:52px">
+      <div class="review-card fade-up">
+        <div class="review-source">Google ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Robert and his team did an amazing job converting my parent's tub to a walk-in shower. They came on time every day, did a beautiful job, cleaned up after themselves and saved us a few thousand dollars compared to competitors."</p>
+        <div class="review-author">
+          <div class="review-avatar">J</div>
+          <div class="review-author-info"><strong>James T.</strong><span>Farmington Hills, MI</span></div>
+        </div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.1s">
+        <div class="review-source">Angi ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Marathon Bath Systems is the best contractor we've ever worked with. Tub to shower conversion and new floor completed in nine days. Hardest-working crew with excellent skills. We love the zero entry and beautiful stone base."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,var(--teal),var(--light-teal))">M</div>
+          <div class="review-author-info"><strong>Margaret K.</strong><span>Sterling Heights, MI</span></div>
+        </div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.2s">
+        <div class="review-source">Google ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"From the first consultation with Robert to the final walkthrough — professional, punctual, and incredibly respectful of our home. The transformation exceeded our expectations. Delivered on time and within budget. Truly 5-star."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#7a6a4a,#a08050)">S</div>
+          <div class="review-author-info"><strong>Sandra L.</strong><span>Livonia, MI</span></div>
+        </div>
+      </div>
+      <div class="review-card fade-up">
+        <div class="review-source">Google ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Best work I've ever had by a contractor in my 73 years. We went through three contractors before working with Robert — hands down the best decision. The materials are high quality and the clean up was the best ever."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#5a6a7a,#7a9ab0)">B</div>
+          <div class="review-author-info"><strong>Barbara W.</strong><span>Canton, MI</span></div>
+        </div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.1s">
+        <div class="review-source">Angi ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Robert gave a great presentation, was knowledgeable on how best to install our walk-in shower. His team was dedicated to their work. The bathroom is just stunning — I chose the right company."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#6a5a7a,#9a80b0)">M</div>
+          <div class="review-author-info"><strong>Millie B.</strong><span>Allen Park, MI</span></div>
+        </div>
+      </div>
+      <div class="review-card fade-up" style="transition-delay:.2s">
+        <div class="review-source">Google ✓</div>
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"We chose Marathon Bath Systems because it's the only company with consistent 5-star reviews on Angie's List. Completely satisfied with the work — crew was courteous, respectful, arrived on time, and worked incredibly hard."</p>
+        <div class="review-author">
+          <div class="review-avatar" style="background:linear-gradient(135deg,#5a7a6a,#80b09a)">D</div>
+          <div class="review-author-info"><strong>David R.</strong><span>Southfield, MI</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="max-w">
+    <div class="eyebrow" style="justify-content:center">How It Works</div>
+    <div class="section-title">Simple 4-Step <em>Process</em></div>
+    <p class="section-sub" style="margin:16px auto 0">From your first call to your finished bathroom — we make it effortless.</p>
+    <div class="process-steps">
+      <div class="step fade-up">
+        <div class="step-num">1</div>
+        <h4>Free Consultation</h4>
+        <p>Call or submit a form. We'll schedule a no-pressure in-home visit to understand your goals and measure your space.</p>
+      </div>
+      <div class="step fade-up" style="transition-delay:.1s">
+        <div class="step-num">2</div>
+        <h4>Custom Design & Quote</h4>
+        <p>We present material options, layouts, and a transparent all-inclusive quote. No hidden fees, no surprises.</p>
+      </div>
+      <div class="step fade-up" style="transition-delay:.2s">
+        <div class="step-num">3</div>
+        <h4>Expert Installation</h4>
+        <p>Our crew arrives on time, works efficiently, and keeps your home clean throughout. Most projects done in 2–3 days.</p>
+      </div>
+      <div class="step fade-up" style="transition-delay:.3s">
+        <div class="step-num">4</div>
+        <h4>Final Walkthrough</h4>
+        <p>We inspect every detail with you to make sure everything is perfect before we consider the job complete.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-section">
+  <div class="max-w">
+    <div class="eyebrow" style="justify-content:center;color:var(--accent2)">Ready to Transform Your Bathroom?</div>
+    <h2>Get Your <em>Free</em><br>In-Home Estimate Today</h2>
+    <p>No obligations. No pressure. Just an honest conversation about what your bathroom could become — and exactly what it will cost.</p>
+    <div class="cta-btns">
+      <a href="https://marathonbathsystems.com/contact-us/" class="btn-cta-white">📋 Request Free Estimate</a>
+      <a href="tel:7348580804" class="btn-cta-outline">📞 Call (734) 858-0804</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="max-w">
+    <div class="contact-grid">
+      <div class="contact-info fade-up">
+        <div class="eyebrow">Get In Touch</div>
+        <h2>Let's Plan Your <em>Dream</em> Bathroom</h2>
+        <p>Fill out the form or give us a call. We'll get back to you within one business day to schedule your free in-home consultation.</p>
+        <div class="contact-items">
+          <a href="tel:7348580804" class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Phone</strong>
+              <span>(734) 858-0804</span>
+            </div>
+          </a>
+          <a href="mailto:marathonbathsystems@gmail.com" class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <span>marathonbathsystems@gmail.com</span>
+            </div>
+          </a>
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Service Area</strong>
+              <span>Metro Detroit & Surrounding Areas</span>
+            </div>
+          </div>
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <strong>Hours</strong>
+              <span>Mon–Fri 8AM–6PM EST</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-card fade-up" style="transition-delay:.15s">
+        <div class="form-title">Request Free Estimate</div>
+        <div class="form-sub">We'll respond within 1 business day.</div>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Jane"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Smith"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone</label><input type="tel" placeholder="(555) 000-0000"></div>
+          <div class="form-group"><label>Email</label><input type="email" placeholder="jane@email.com"></div>
+        </div>
+        <div class="form-group">
+          <label>Service Interested In</label>
+          <select>
+            <option value="" disabled selected>Select a service...</option>
+            <option>Tub-to-Shower Conversion</option>
+            <option>Walk-In Bathtub</option>
+            <option>Tub & Tile Refinishing</option>
+            <option>Full Bathroom Remodel</option>
+            <option>Custom Shower Design</option>
+            <option>Flooring / Accessibility</option>
+            <option>Not Sure — Need Advice</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us About Your Project</label>
+          <textarea placeholder="Describe your current bathroom and what you'd like changed..."></textarea>
+        </div>
+        <button class="btn-form-submit" type="button">✉ Send Request — It's Free</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="max-w">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo-foot">Marathon <span>Bath</span> Systems</div>
+        <p>Metro Detroit's most trusted bathroom remodeling company. 20+ years of superior craftsmanship, honest pricing, and 5-star service.</p>
+        <div class="footer-badges">
+          <div class="footer-badge-item">⭐ 5.0 Google</div>
+          <div class="footer-badge-item">✅ Google Guaranteed</div>
+          <div class="footer-badge-item">🏆 Angi Award 2022</div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="https://marathonbathsystems.com/tub-to-walk-in-shower/">Tub-to-Shower Conversion</a>
+        <a href="https://marathonbathsystems.com/walk-in-shower/">Walk-In Bathtubs</a>
+        <a href="https://marathonbathsystems.com/services/">Tub & Tile Refinishing</a>
+        <a href="https://marathonbathsystems.com/services/">Full Bathroom Remodel</a>
+        <a href="https://marathonbathsystems.com/services/">Custom Showers</a>
+      </div>
+      <div class="footer-col">
+        <h5>Areas Served</h5>
+        <a href="#">Farmington Hills</a>
+        <a href="#">Sterling Heights</a>
+        <a href="#">Livonia</a>
+        <a href="#">Southfield</a>
+        <a href="#">Allen Park & more</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="tel:7348580804">(734) 858-0804</a>
+        <a href="mailto:marathonbathsystems@gmail.com">marathonbathsystems@gmail.com</a>
+        <a href="https://marathonbathsystems.com/contact-us/">Free Estimate →</a>
+        <a href="https://marathonbathsystems.com/">marathonbathsystems.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Marathon Bath Systems. All rights reserved.</span>
+      <span>Est. Metro Detroit · Licensed & Insured · Google Guaranteed ✅</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Sticky header shadow
+const header = document.getElementById('main-header');
+window.addEventListener('scroll', () => {
+  header.style.boxShadow = window.scrollY > 60 ? '0 4px 30px rgba(92,74,53,.1)' : '';
+});
+
+// Scroll-reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// Smooth form feedback
+document.querySelector('.btn-form-submit').addEventListener('click', function() {
+  this.textContent = '✓ Request Sent! We\'ll be in touch soon.';
+  this.style.background = 'linear-gradient(135deg, #4a7b7a, #6fa3a2)';
+  this.disabled = true;
+});
+</script>
+</body>
+</html>
